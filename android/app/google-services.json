@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "748226463791",
+    "project_id": "prison-financial-system",
+    "storage_bucket": "prison-financial-system.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748226463791:android:1d8054e6ae4e1ad27a1eda",
+        "android_client_info": {
+          "package_name": "com.example.my_mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuUnOrkE0ibg_PkvBg0wvivUOONi-9HAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
